@@ -168,6 +168,6 @@
   },
   "sap.cloud": {
     "public": true,
-    "service": "incidentmanagement.servicecw24"
+    "service": "incidentmanagement.service"
   }
 }

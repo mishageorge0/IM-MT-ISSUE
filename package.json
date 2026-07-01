@@ -3,14 +3,14 @@
   "version": "1.0.0",
   "dependencies": {
     "@cap-js/hana": "^2",
-    "@sap/cds": "^9.9.1",
-    "@sap/cds-dk": "^9.9.2",
+    "@sap/cds": "^9.9.2",
+    "@sap/cds-mtxs": "^3",
     "@sap/xssec": "^4"
   },
   "devDependencies": {
     "@cap-js/cds-test": "^1.0.1",
     "@cap-js/sqlite": "^2.4",
-    "@sap/cds-dk": "^9",
+    "@sap/cds-dk": "^9.9.3",
     "cds-plugin-ui5": "^0.13.0",
     "jest": "^30.4.2"
   },
@@ -34,18 +34,28 @@
               "roles": [
                 "admin"
               ]
+            },
+            "erin": {
+              "roles": [
+                "support"
+              ]
             }
           }
         }
       },
       "[production]": {
         "db": "hana",
-        "auth": "xsuaa"
+        "auth": "xsuaa",
+        "multitenancy": true
       },
       "destinations": true,
       "html5-repo": true,
-      "workzone": true
-    }
+      "workzone": true,
+      "[with-mtx]": {
+        "multitenancy": true
+      }
+    },
+    "profile": "with-mtx-sidecar"
   },
   "private": true,
   "workspaces": [
